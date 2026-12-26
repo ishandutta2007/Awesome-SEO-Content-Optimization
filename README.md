@@ -86,6 +86,8 @@ Curated open-source engines, developer tools, and AI agent frameworks for self-h
 - **[n8n SEO Templates](https://github.com/Marvomatic/n8n-templates)** [![GitHub_Stars](https://img.shields.io/github/stars/Marvomatic/n8n-templates?style=social&color=white)](https://github.com/Marvomatic/n8n-templates/stargazers)  
   ⚡ Automated workflow pipelines for keyword research, content briefs, programmatic SEO publishing, and competitor tracking using n8n automation.
 
+- [Shopify & GMC Feed/Schema Auditor](https://apify.com/hadj_studio/shopify-gmc-feed-schema-auditor) — Automated Shopify & Google Merchant Center (GMC) SEO, GTIN, price/schema mismatch, and policy-risk auditor available as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
+
 - **[LibreCrawl](https://github.com/PhialsBasement/LibreCrawl)** [![GitHub_Stars](https://img.shields.io/github/stars/PhialsBasement/LibreCrawl?style=social&color=white)](https://github.com/PhialsBasement/LibreCrawl/stargazers)  
   🕷️ High-performance open-source technical SEO crawler and site auditor designed to diagnose on-page architecture, broken links, meta tags, and indexability issues.
 
